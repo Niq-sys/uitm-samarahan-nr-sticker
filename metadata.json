@@ -1,0 +1,7 @@
+{
+  "name": "UiTM Samarahan NR Sticker Portal",
+  "description": "A comprehensive digital portal for Non-Resident (NR) students at UiTM Samarahan to apply for and manage their vehicle stickers, featuring an AI-powered assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
